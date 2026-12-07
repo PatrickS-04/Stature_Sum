@@ -68,5 +68,7 @@
 		</array>
 		<key>UIStatusBarHidden</key>
 		<false/>
-	</dict>
+		<key>NSFaceIDUsageDescription</key>
+		<string>Stature Sum uses Face ID to unlock your balances quickly.</string>
+</dict>
 </plist>
