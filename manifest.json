@@ -5,7 +5,7 @@
     "display": "standalone",
     "background_color": "#2C2C2C",
     "theme_color": "#2C2C2C",
-    "description": "A new Flutter project.",
+    "description": "Personal wealth tracker: see your total and where your money sits.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
